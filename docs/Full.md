@@ -7,6 +7,12 @@ Windows x64；约 13.6 GB 下载，建议原包解压和安装预留 45 GB。需
 
 ## 下载和安装
 
+**网盘整包下载（免分卷）**：也可前往 [个人主页 · LiveTranslator](https://winkychai.cn/live-translator/)，按页面提示获取百度网盘下载链接。网盘提供完整压缩包，下载后直接解压并运行安装器，无需下载、合并 GitHub 的 7 个分卷。具体版本以网盘文件名为准。
+
+**Single-archive alternative:** Visit the [project website](https://winkychai.cn/live-translator/) for the Baidu Netdisk download. No GitHub split-file joining is required; download the archive, extract it and run the installer. Check the archive filename for its version.
+
+**GitHub 分卷下载：**
+
 1. 下载 `.zip.001` 到 `.zip.007` 七个分卷、`Join-Full.cmd` 及 `Full-SHA256SUMS.txt` 到同一目录。每个分卷不超过 GitHub 2 GiB 限制。不要下载其他版本的分卷。
 2. 双击 `Join-Full.cmd`，它先核对每个分卷 SHA-256，再合并为原始 ZIP 并核验完整 ZIP 哈希；如果不能运行，可使用支持分卷 ZIP 的 7-Zip，从 `.zip.001` 打开，核验分卷哈希。为合并 ZIP 另预留约 14 GB，合并后可自行清除下载分卷以节约空间。
 3. 完整解压合并生成的 ZIP，阅读原包 `先读我-安装与卸载.txt`，运行 `LiveTranslator-Setup.exe`。安装器未签名，保持系统防护开启。缺少 NVIDIA 驱动或 VB-CABLE 时按引导操作。
