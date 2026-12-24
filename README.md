@@ -6,6 +6,10 @@
 
 > **发布状态 / Release status：** 轻量版与完整版均已公开：[Lite Release](../../releases/tag/r7-lite) · [Full Release](../../releases/tag/r7-full)。两者均为非商业研究/评估预发布版；安装器未签名，干净 Windows 端到端复测尚未全部覆盖，源码未公开。
 
+**网盘整包下载（免分卷）**：也可前往 [个人主页 · LiveTranslator](https://winkychai.cn/live-translator/)，按页面提示获取百度网盘下载链接。网盘提供完整压缩包，下载后直接解压并运行安装器，无需下载、合并 GitHub 的 7 个分卷。具体版本以网盘文件名为准。
+
+**Single-archive alternative:** Visit the [project website](https://winkychai.cn/live-translator/) for the Baidu Netdisk download. No GitHub split-file joining is required; download the archive, extract it and run the installer. Check the archive filename for its version.
+
 ## 选择版本 / Choose an edition
 
 | | 轻量版 Lite | 完整版 Full |
