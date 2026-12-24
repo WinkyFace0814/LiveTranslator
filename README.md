@@ -4,7 +4,7 @@
 
 [项目介绍](https://winkychai.cn/live-translator/) · [轻量版 / Lite](docs/Lite.md) · [完整版 / Full](docs/Full.md)
 
-> **发布状态 / Release status：** 目前仅公开项目介绍和版本说明。安装包与源码尚未在此仓库公开，安装包待第三方再分发许可和安全审查通过后发布。 No binary downloads or source code are currently published.
+> **发布状态 / Release status：** 轻量版已公开：[Lite Release](../../releases/tag/r7-lite)。完整版分卷正在上传。两者均为非商业研究/评估预发布版，安装器未签名、干净 Windows 端到端复测尚未完整覆盖；源码未公开。
 
 ## 选择版本 / Choose an edition
 
