@@ -1,6 +1,6 @@
 # LiveTranslator R7 · 完整版 / Full
 
-> 安装包及分卷尚未公开。以下为版本说明和后续安装指南。
+> 安装包及分卷已公开：[下载 Full Release](https://github.com/chaijingjie280-ship-it/LiveTranslator/releases/tag/r7-full)。非商业研究/评估预发布版；安装器未签名，干净 Windows 端到端复测尚未全部覆盖。
 
 
 Windows x64；约 13.6 GB 下载，建议原包解压和安装预留 45 GB。需要 NVIDIA CUDA 兼容显卡与驱动。包含轻量混合、纯云端及完全离线模式；安装器按可用显存推荐 3B/8B，亦可手动选择，仅安装所选模型。3B 仅限非商业研究或评估；8B 模型许可及各组件详细条款随包。
