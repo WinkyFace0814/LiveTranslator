@@ -1,6 +1,6 @@
 # LiveTranslator R7 · 轻量版 / Lite
 
-> 安装包尚未公开。以下为版本说明和后续安装指南。
+> 安装包已公开：[下载 Lite Release](../releases/tag/r7-lite)。非商业研究/评估预发布版，安装器未签名，干净 Windows 端到端复测未全部覆盖。
 
 
 Windows x64；约 246 MB 下载，建议预留 3 GB；不需要独立显卡。支持本机 Whisper Base + DeepSeek 的轻量混合，以及 Azure Speech + DeepSeek 的纯云端模式。自备 API Key，联网调用产生的费用由用户承担。不包含离线 Qwen 模型或 CUDA GPU 环境。
