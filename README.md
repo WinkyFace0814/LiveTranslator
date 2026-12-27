@@ -1,5 +1,17 @@
 # LiveTranslator · AI 实时同传
 
+## R8.4 · 最新测试版 / Latest preview
+
+**[从 GitHub 下载 R8.4 / Download R8.4](https://github.com/WinkyFace0814/LiveTranslator/releases/tag/r8.4)**
+
+- Windows 原生 WASAPI 声音回环，默认无需 VB-CABLE；支持系统默认输出、指定设备与支持系统上的指定应用捕获。
+- 新增启动调优进度条、加载/就绪状态；保留 8B 与 Qwen4 本地模型、混合和云端、字幕、问答与课程摘要。
+- 完整 ZIP 通过分卷下载，按 Release 说明合并与校验。主页网盘目前可能仍提供旧版本；R8.4 网盘链接待作者更新。
+- 非商业研究/评估预发布，未签名；已在开发机通过安装文件校验和设备自检，不保证所有其他设备的兼容性。
+
+Native Windows loopback audio, per-device and supported per-app capture, and visible model warm-up progress. Download the GitHub parts and verify the ZIP before installation.
+
+
 Windows 桌面端个人开发的实时双语字幕与 AI 应答应用，用于外语课程、会议及媒体内容。它不是官方翻译服务或考试辅助工具。
 
 [项目介绍](https://winkychai.cn/live-translator/) · [R8.1 测试版](../../releases/tag/r8.1) · [R7 轻装版](../../releases/tag/r7-lite) · [R7 完整版](../../releases/tag/r7-full)
